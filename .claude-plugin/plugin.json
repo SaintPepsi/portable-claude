@@ -1,0 +1,16 @@
+{
+  "name": "portable",
+  "description": "Portable's engineering best practices and workflows for Claude Code",
+  "version": "0.1.0",
+  "author": {
+    "name": "Portable"
+  },
+  "keywords": [
+    "portable",
+    "best-practices",
+    "workflows",
+    "engineering",
+    "coaching",
+    "skill-creation"
+  ]
+}
